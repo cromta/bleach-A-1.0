@@ -69,7 +69,7 @@ This project is inspired by the Bleach universe, but it is a fan-made project an
 
 ## Author
 
-Created by Cromta / CromtaTech
+Created by Cromta
 
 Part of the BleachVibesEclipse project ecosystem.
 
